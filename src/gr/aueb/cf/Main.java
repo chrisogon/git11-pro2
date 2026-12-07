@@ -7,4 +7,7 @@ public class Main {
         int b = 10;
         int sum = 0;
     }
+    public static int add(int a, int b) {
+
+    }
 }
